@@ -1,0 +1,251 @@
+iso3,iso2,nombre_pais,region,subregion,area_km2,n_idiomas,idioma_principal,latitud,longitud,es_miembro_onu,es_independiente
+ABW,AW,Aruba,Americas,Caribbean,180.0,2,Dutch,12.5,-69.96666666,False,False
+AFG,AF,Afghanistan,Asia,Southern Asia,652230.0,3,Dari,33.0,65.0,True,True
+AGO,AO,Angola,Africa,Middle Africa,1246700.0,1,Portuguese,-12.5,18.5,True,True
+AIA,AI,Anguilla,Americas,Caribbean,91.0,1,English,18.25,-63.16666666,False,False
+ALA,AX,Åland Islands,Europe,Northern Europe,1580.0,1,Swedish,60.116667,19.9,False,False
+ALB,AL,Albania,Europe,Southeast Europe,28748.0,1,Albanian,41.0,20.0,True,True
+AND,AD,Andorra,Europe,Southern Europe,468.0,1,Catalan,42.5,1.5,True,True
+ARE,AE,United Arab Emirates,Asia,Western Asia,83600.0,1,Arabic,24.0,54.0,True,True
+ARG,AR,Argentina,Americas,South America,2780400.0,2,Guaraní,-34.0,-64.0,True,True
+ARM,AM,Armenia,Asia,Western Asia,29743.0,1,Armenian,40.0,45.0,True,True
+ASM,AS,American Samoa,Oceania,Polynesia,199.0,2,English,-14.33333333,-170.0,False,False
+ATA,AQ,Antarctica,Antarctic,,14000000.0,0,,-90.0,0.0,False,False
+ATF,TF,French Southern and Antarctic Lands,Antarctic,,7747.0,1,French,-49.25,69.167,False,False
+ATG,AG,Antigua and Barbuda,Americas,Caribbean,442.0,1,English,17.05,-61.8,True,True
+AUS,AU,Australia,Oceania,Australia and New Zealand,7692024.0,1,English,-27.0,133.0,True,True
+AUT,AT,Austria,Europe,Central Europe,83871.0,1,Austro-Bavarian German,47.33333333,13.33333333,True,True
+AZE,AZ,Azerbaijan,Asia,Western Asia,86600.0,2,Azerbaijani,40.5,47.5,True,True
+BDI,BI,Burundi,Africa,Eastern Africa,27834.0,2,French,-3.5,30.0,True,True
+BEL,BE,Belgium,Europe,Western Europe,30528.0,3,German,50.83333333,4.0,True,True
+BEN,BJ,Benin,Africa,Western Africa,112622.0,1,French,9.5,2.25,True,True
+BFA,BF,Burkina Faso,Africa,Western Africa,272967.0,1,French,13.0,-2.0,True,True
+BGD,BD,Bangladesh,Asia,Southern Asia,147570.0,1,Bengali,24.0,90.0,True,True
+BGR,BG,Bulgaria,Europe,Southeast Europe,110879.0,1,Bulgarian,43.0,25.0,True,True
+BHR,BH,Bahrain,Asia,Western Asia,765.0,1,Arabic,26.0,50.55,True,True
+BHS,BS,Bahamas,Americas,Caribbean,13943.0,1,English,24.25,-76.0,True,True
+BIH,BA,Bosnia and Herzegovina,Europe,Southeast Europe,51209.0,3,Bosnian,44.0,18.0,True,True
+BLM,BL,Saint Barthélemy,Americas,Caribbean,21.0,1,French,18.5,-63.41666666,False,False
+SHN,SH,"Saint Helena, Ascension and Tristan da Cunha",Africa,Western Africa,394.0,1,English,-15.95,-5.72,False,False
+BLR,BY,Belarus,Europe,Eastern Europe,207600.0,2,Belarusian,53.0,28.0,True,True
+BLZ,BZ,Belize,Americas,Central America,22966.0,3,Belizean Creole,17.25,-88.75,True,True
+BMU,BM,Bermuda,Americas,North America,54.0,1,English,32.33333333,-64.75,False,False
+BOL,BO,Bolivia,Americas,South America,1098581.0,4,Aymara,-17.0,-65.0,True,True
+BES,BQ,Caribbean Netherlands,Americas,Caribbean,328.0,3,English,12.18,-68.25,False,False
+BRA,BR,Brazil,Americas,South America,8515767.0,1,Portuguese,-10.0,-55.0,True,True
+BRB,BB,Barbados,Americas,Caribbean,430.0,1,English,13.16666666,-59.53333333,True,True
+BRN,BN,Brunei,Asia,South-Eastern Asia,5765.0,1,Malay,4.5,114.66666666,True,True
+BTN,BT,Bhutan,Asia,Southern Asia,38394.0,1,Dzongkha,27.5,90.5,True,True
+BVT,BV,Bouvet Island,Antarctic,,49.0,1,Norwegian,-54.43333333,3.4,False,False
+BWA,BW,Botswana,Africa,Southern Africa,582000.0,2,English,-22.0,24.0,True,True
+CAF,CF,Central African Republic,Africa,Middle Africa,622984.0,2,French,7.0,21.0,True,True
+CAN,CA,Canada,Americas,North America,9984670.0,2,English,60.0,-95.0,True,True
+CCK,CC,Cocos (Keeling) Islands,Oceania,Australia and New Zealand,14.0,1,English,-12.5,96.83333333,False,False
+CHE,CH,Switzerland,Europe,Western Europe,41284.0,4,French,47.0,8.0,True,True
+CHL,CL,Chile,Americas,South America,756102.0,1,Spanish,-30.0,-71.0,True,True
+CHN,CN,China,Asia,Eastern Asia,9706961.0,1,Chinese,35.0,105.0,True,True
+CIV,CI,Ivory Coast,Africa,Western Africa,322463.0,1,French,8.0,-5.0,True,True
+CMR,CM,Cameroon,Africa,Middle Africa,475442.0,2,English,6.0,12.0,True,True
+COD,CD,DR Congo,Africa,Middle Africa,2344858.0,5,French,0.0,25.0,True,True
+COG,CG,Congo,Africa,Middle Africa,342000.0,3,French,-1.0,15.0,True,True
+COK,CK,Cook Islands,Oceania,Polynesia,236.0,2,English,-21.23333333,-159.76666666,False,False
+COL,CO,Colombia,Americas,South America,1141748.0,1,Spanish,4.0,-72.0,True,True
+COM,KM,Comoros,Africa,Eastern Africa,1862.0,3,Arabic,-12.16666666,44.25,True,True
+CPV,CV,Cape Verde,Africa,Western Africa,4033.0,1,Portuguese,16.0,-24.0,True,True
+CRI,CR,Costa Rica,Americas,Central America,51100.0,1,Spanish,10.0,-84.0,True,True
+CUB,CU,Cuba,Americas,Caribbean,109884.0,1,Spanish,21.5,-80.0,True,True
+CUW,CW,Curaçao,Americas,Caribbean,444.0,3,English,12.116667,-68.933333,False,False
+CXR,CX,Christmas Island,Oceania,Australia and New Zealand,135.0,1,English,-10.5,105.66666666,False,False
+CYM,KY,Cayman Islands,Americas,Caribbean,264.0,1,English,19.5,-80.5,False,False
+CYP,CY,Cyprus,Europe,Southern Europe,9251.0,2,Greek,35.0,33.0,True,True
+CZE,CZ,Czechia,Europe,Central Europe,78865.0,2,Czech,49.75,15.5,True,True
+DEU,DE,Germany,Europe,Western Europe,357114.0,1,German,51.0,9.0,True,True
+DJI,DJ,Djibouti,Africa,Eastern Africa,23200.0,2,Arabic,11.5,43.0,True,True
+DMA,DM,Dominica,Americas,Caribbean,751.0,1,English,15.41666666,-61.33333333,True,True
+DNK,DK,Denmark,Europe,Northern Europe,43094.0,1,Danish,56.0,10.0,True,True
+DOM,DO,Dominican Republic,Americas,Caribbean,48671.0,1,Spanish,19.0,-70.66666666,True,True
+DZA,DZ,Algeria,Africa,Northern Africa,2381741.0,1,Arabic,28.0,3.0,True,True
+ECU,EC,Ecuador,Americas,South America,276841.0,1,Spanish,-2.0,-77.5,True,True
+EGY,EG,Egypt,Africa,Northern Africa,1002450.0,1,Arabic,27.0,30.0,True,True
+ERI,ER,Eritrea,Africa,Eastern Africa,117600.0,3,Arabic,15.0,39.0,True,True
+ESH,EH,Western Sahara,Africa,Northern Africa,266000.0,3,Berber,24.5,-13.0,False,False
+ESP,ES,Spain,Europe,Southern Europe,505992.0,1,Spanish,40.0,-4.0,True,True
+EST,EE,Estonia,Europe,Northern Europe,45227.0,1,Estonian,59.0,26.0,True,True
+ETH,ET,Ethiopia,Africa,Eastern Africa,1104300.0,1,Amharic,8.0,38.0,True,True
+FIN,FI,Finland,Europe,Northern Europe,338424.0,2,Finnish,64.0,26.0,True,True
+FJI,FJ,Fiji,Oceania,Melanesia,18272.0,3,English,-18.0,175.0,True,True
+FLK,FK,Falkland Islands,Americas,South America,12173.0,1,English,-51.75,-59.0,False,False
+FRA,FR,France,Europe,Western Europe,551695.0,1,French,46.0,2.0,True,True
+FRO,FO,Faroe Islands,Europe,Northern Europe,1393.0,2,Danish,62.0,-7.0,False,False
+FSM,FM,Micronesia,Oceania,Micronesia,702.0,1,English,6.91666666,158.25,True,True
+GAB,GA,Gabon,Africa,Middle Africa,267668.0,1,French,-1.0,11.75,True,True
+GBR,GB,United Kingdom,Europe,Northern Europe,242900.0,1,English,54.0,-2.0,True,True
+GEO,GE,Georgia,Asia,Western Asia,69700.0,1,Georgian,42.0,43.5,True,True
+GGY,GG,Guernsey,Europe,Northern Europe,78.0,3,English,49.46666666,-2.58333333,False,False
+GHA,GH,Ghana,Africa,Western Africa,238533.0,1,English,8.0,-2.0,True,True
+GIB,GI,Gibraltar,Europe,Southern Europe,6.0,1,English,36.13333333,-5.35,False,False
+GIN,GN,Guinea,Africa,Western Africa,245857.0,1,French,11.0,-10.0,True,True
+GLP,GP,Guadeloupe,Americas,Caribbean,1628.0,1,French,16.25,-61.583333,False,False
+GMB,GM,Gambia,Africa,Western Africa,10689.0,1,English,13.46666666,-16.56666666,True,True
+GNB,GW,Guinea-Bissau,Africa,Western Africa,36125.0,2,Portuguese,12.0,-15.0,True,True
+GNQ,GQ,Equatorial Guinea,Africa,Middle Africa,28051.0,3,French,2.0,10.0,True,True
+GRC,GR,Greece,Europe,Southern Europe,131990.0,1,Greek,39.0,22.0,True,True
+GRD,GD,Grenada,Americas,Caribbean,344.0,1,English,12.11666666,-61.66666666,True,True
+GRL,GL,Greenland,Americas,North America,2166086.0,1,Greenlandic,72.0,-40.0,False,False
+GTM,GT,Guatemala,Americas,Central America,108889.0,1,Spanish,15.5,-90.25,True,True
+GUF,GF,French Guiana,Americas,South America,83534.0,1,French,4.0,-53.0,False,False
+GUM,GU,Guam,Oceania,Micronesia,549.0,3,Chamorro,13.46666666,144.78333333,False,False
+GUY,GY,Guyana,Americas,South America,214969.0,1,English,5.0,-59.0,True,True
+HKG,HK,Hong Kong,Asia,Eastern Asia,1104.0,2,English,22.267,114.188,False,False
+HMD,HM,Heard Island and McDonald Islands,Antarctic,,412.0,1,English,-53.1,72.51666666,False,False
+HND,HN,Honduras,Americas,Central America,112492.0,1,Spanish,15.0,-86.5,True,True
+HRV,HR,Croatia,Europe,Southeast Europe,56594.0,1,Croatian,45.16666666,15.5,True,True
+HTI,HT,Haiti,Americas,Caribbean,27750.0,2,French,19.0,-72.41666666,True,True
+HUN,HU,Hungary,Europe,Central Europe,93028.0,1,Hungarian,47.0,20.0,True,True
+IDN,ID,Indonesia,Asia,South-Eastern Asia,1904569.0,1,Indonesian,-5.0,120.0,True,True
+IMN,IM,Isle of Man,Europe,Northern Europe,572.0,2,English,54.25,-4.5,False,False
+IND,IN,India,Asia,Southern Asia,3287590.0,3,English,20.0,77.0,True,True
+IOT,IO,British Indian Ocean Territory,Africa,Eastern Africa,60.0,1,English,-6.0,71.5,False,False
+IRL,IE,Ireland,Europe,Northern Europe,70273.0,2,English,53.0,-8.0,True,True
+IRN,IR,Iran,Asia,Southern Asia,1648195.0,1,Persian (Farsi),32.0,53.0,True,True
+IRQ,IQ,Iraq,Asia,Western Asia,438317.0,3,Arabic,33.0,44.0,True,True
+ISL,IS,Iceland,Europe,Northern Europe,103000.0,1,Icelandic,65.0,-18.0,True,True
+ISR,IL,Israel,Asia,Western Asia,20770.0,2,Arabic,31.47,35.13,True,True
+ITA,IT,Italy,Europe,Southern Europe,301336.0,1,Italian,42.83333333,12.83333333,True,True
+JAM,JM,Jamaica,Americas,Caribbean,10991.0,2,English,18.25,-77.5,True,True
+JEY,JE,Jersey,Europe,Northern Europe,116.0,3,English,49.25,-2.16666666,False,False
+JOR,JO,Jordan,Asia,Western Asia,89342.0,1,Arabic,31.0,36.0,True,True
+JPN,JP,Japan,Asia,Eastern Asia,377930.0,1,Japanese,36.0,138.0,True,True
+KAZ,KZ,Kazakhstan,Asia,Central Asia,2724900.0,2,Kazakh,48.0,68.0,True,True
+KEN,KE,Kenya,Africa,Eastern Africa,580367.0,2,English,1.0,38.0,True,True
+KGZ,KG,Kyrgyzstan,Asia,Central Asia,199951.0,2,Kyrgyz,41.0,75.0,True,True
+KHM,KH,Cambodia,Asia,South-Eastern Asia,181035.0,1,Khmer,13.0,105.0,True,True
+KIR,KI,Kiribati,Oceania,Micronesia,811.0,2,English,1.41666666,173.0,True,True
+KNA,KN,Saint Kitts and Nevis,Americas,Caribbean,261.0,1,English,17.33333333,-62.75,True,True
+KOR,KR,South Korea,Asia,Eastern Asia,100210.0,1,Korean,37.0,127.5,True,True
+UNK,XK,Kosovo,Europe,Southeast Europe,10908.0,2,Albanian,42.666667,21.166667,False,
+KWT,KW,Kuwait,Asia,Western Asia,17818.0,1,Arabic,29.5,45.75,True,True
+LAO,LA,Laos,Asia,South-Eastern Asia,236800.0,1,Lao,18.0,105.0,True,True
+LBN,LB,Lebanon,Asia,Western Asia,10452.0,2,Arabic,33.83333333,35.83333333,True,True
+LBR,LR,Liberia,Africa,Western Africa,111369.0,1,English,6.5,-9.5,True,True
+LBY,LY,Libya,Africa,Northern Africa,1759540.0,1,Arabic,25.0,17.0,True,True
+LCA,LC,Saint Lucia,Americas,Caribbean,616.0,1,English,13.88333333,-60.96666666,True,True
+LIE,LI,Liechtenstein,Europe,Western Europe,160.0,1,German,47.26666666,9.53333333,True,True
+LKA,LK,Sri Lanka,Asia,Southern Asia,65610.0,2,Sinhala,7.0,81.0,True,True
+LSO,LS,Lesotho,Africa,Southern Africa,30355.0,2,English,-29.5,28.5,True,True
+LTU,LT,Lithuania,Europe,Northern Europe,65300.0,1,Lithuanian,56.0,24.0,True,True
+LUX,LU,Luxembourg,Europe,Western Europe,2586.0,3,German,49.75,6.16666666,True,True
+LVA,LV,Latvia,Europe,Northern Europe,64559.0,1,Latvian,57.0,25.0,True,True
+MAC,MO,Macau,Asia,Eastern Asia,30.0,2,Portuguese,22.16666666,113.55,False,False
+MAF,MF,Saint Martin,Americas,Caribbean,53.0,1,French,18.08333333,-63.95,False,False
+MAR,MA,Morocco,Africa,Northern Africa,446550.0,2,Arabic,32.0,-5.0,True,True
+MCO,MC,Monaco,Europe,Western Europe,2.02,1,French,43.73333333,7.4,True,True
+MDA,MD,Moldova,Europe,Eastern Europe,33846.0,1,Moldavian,47.0,29.0,True,True
+MDG,MG,Madagascar,Africa,Eastern Africa,587041.0,2,French,-20.0,47.0,True,True
+MDV,MV,Maldives,Asia,Southern Asia,300.0,1,Maldivian,3.25,73.0,True,True
+MEX,MX,Mexico,Americas,North America,1964375.0,1,Spanish,23.0,-102.0,True,True
+MHL,MH,Marshall Islands,Oceania,Micronesia,181.0,2,English,9.0,168.0,True,True
+MKD,MK,North Macedonia,Europe,Southeast Europe,25713.0,1,Macedonian,41.83333333,22.0,True,True
+MLI,ML,Mali,Africa,Western Africa,1240192.0,1,French,17.0,-4.0,True,True
+MLT,MT,Malta,Europe,Southern Europe,316.0,2,English,35.83333333,14.58333333,True,True
+MMR,MM,Myanmar,Asia,South-Eastern Asia,676578.0,1,Burmese,22.0,98.0,True,True
+MNE,ME,Montenegro,Europe,Southeast Europe,13812.0,1,Montenegrin,42.5,19.3,True,True
+MNG,MN,Mongolia,Asia,Eastern Asia,1564110.0,1,Mongolian,46.0,105.0,True,True
+MNP,MP,Northern Mariana Islands,Oceania,Micronesia,464.0,3,Carolinian,15.2,145.75,False,False
+MOZ,MZ,Mozambique,Africa,Eastern Africa,801590.0,1,Portuguese,-18.25,35.0,True,True
+MRT,MR,Mauritania,Africa,Western Africa,1030700.0,1,Arabic,20.0,-12.0,True,True
+MSR,MS,Montserrat,Americas,Caribbean,102.0,1,English,16.75,-62.2,False,False
+MTQ,MQ,Martinique,Americas,Caribbean,1128.0,1,French,14.666667,-61.0,False,False
+MUS,MU,Mauritius,Africa,Eastern Africa,2040.0,3,English,-20.28333333,57.55,True,True
+MWI,MW,Malawi,Africa,Eastern Africa,118484.0,2,English,-13.5,34.0,True,True
+MYS,MY,Malaysia,Asia,South-Eastern Asia,330803.0,2,English,2.5,112.5,True,True
+MYT,YT,Mayotte,Africa,Eastern Africa,374.0,1,French,-12.83333333,45.16666666,False,False
+NAM,NA,Namibia,Africa,Southern Africa,825615.0,9,Afrikaans,-22.0,17.0,True,True
+NCL,NC,New Caledonia,Oceania,Melanesia,18575.0,1,French,-21.5,165.5,False,False
+NER,NE,Niger,Africa,Western Africa,1267000.0,1,French,16.0,8.0,True,True
+NFK,NF,Norfolk Island,Oceania,Australia and New Zealand,36.0,2,English,-29.03333333,167.95,False,False
+NGA,NG,Nigeria,Africa,Western Africa,923768.0,1,English,10.0,8.0,True,True
+NIC,NI,Nicaragua,Americas,Central America,130373.0,1,Spanish,13.0,-85.0,True,True
+NIU,NU,Niue,Oceania,Polynesia,260.0,2,English,-19.03333333,-169.86666666,False,False
+NLD,NL,Netherlands,Europe,Western Europe,41850.0,1,Dutch,52.5,5.75,True,True
+NOR,NO,Norway,Europe,Northern Europe,323802.0,3,Norwegian Nynorsk,62.0,10.0,True,True
+NPL,NP,Nepal,Asia,Southern Asia,147181.0,1,Nepali,28.0,84.0,True,True
+NRU,NR,Nauru,Oceania,Micronesia,21.0,2,English,-0.53333333,166.91666666,True,True
+NZL,NZ,New Zealand,Oceania,Australia and New Zealand,270467.0,3,English,-41.0,174.0,True,True
+OMN,OM,Oman,Asia,Western Asia,309500.0,1,Arabic,21.0,57.0,True,True
+PAK,PK,Pakistan,Asia,Southern Asia,881912.0,2,English,30.0,70.0,True,True
+PAN,PA,Panama,Americas,Central America,75417.0,1,Spanish,9.0,-80.0,True,True
+PCN,PN,Pitcairn Islands,Oceania,Polynesia,47.0,1,English,-25.06666666,-130.1,False,False
+PER,PE,Peru,Americas,South America,1285216.0,3,Aymara,-10.0,-76.0,True,True
+PHL,PH,Philippines,Asia,South-Eastern Asia,342353.0,2,English,13.0,122.0,True,True
+PLW,PW,Palau,Oceania,Micronesia,459.0,2,English,7.5,134.5,True,True
+PNG,PG,Papua New Guinea,Oceania,Melanesia,462840.0,3,English,-6.0,147.0,True,True
+POL,PL,Poland,Europe,Central Europe,312679.0,1,Polish,52.0,20.0,True,True
+PRI,PR,Puerto Rico,Americas,Caribbean,8870.0,2,English,18.25,-66.5,False,False
+PRK,KP,North Korea,Asia,Eastern Asia,120538.0,1,Korean,40.0,127.0,True,True
+PRT,PT,Portugal,Europe,Southern Europe,92090.0,1,Portuguese,39.5,-8.0,True,True
+PRY,PY,Paraguay,Americas,South America,406752.0,2,Guaraní,-23.0,-58.0,True,True
+PSE,PS,Palestine,Asia,Western Asia,6220.0,1,Arabic,31.9,35.2,False,False
+PYF,PF,French Polynesia,Oceania,Polynesia,4167.0,1,French,-15.0,-140.0,False,False
+QAT,QA,Qatar,Asia,Western Asia,11586.0,1,Arabic,25.5,51.25,True,True
+REU,RE,Réunion,Africa,Eastern Africa,2511.0,1,French,-21.15,55.5,False,False
+ROU,RO,Romania,Europe,Southeast Europe,238391.0,1,Romanian,46.0,25.0,True,True
+RUS,RU,Russia,Europe,Eastern Europe,17098242.0,1,Russian,60.0,100.0,True,True
+RWA,RW,Rwanda,Africa,Eastern Africa,26338.0,3,English,-2.0,30.0,True,True
+SAU,SA,Saudi Arabia,Asia,Western Asia,2149690.0,1,Arabic,25.0,45.0,True,True
+SDN,SD,Sudan,Africa,Northern Africa,1886068.0,2,Arabic,15.0,30.0,True,True
+SEN,SN,Senegal,Africa,Western Africa,196722.0,1,French,14.0,-14.0,True,True
+SGP,SG,Singapore,Asia,South-Eastern Asia,710.0,4,English,1.36666666,103.8,True,True
+SGS,GS,South Georgia,Antarctic,,3903.0,1,English,-54.5,-37.0,False,False
+SJM,SJ,Svalbard and Jan Mayen,Europe,Northern Europe,-1.0,1,Norwegian,78.0,20.0,False,False
+SLB,SB,Solomon Islands,Oceania,Melanesia,28896.0,1,English,-8.0,159.0,True,True
+SLE,SL,Sierra Leone,Africa,Western Africa,71740.0,1,English,8.5,-11.5,True,True
+SLV,SV,El Salvador,Americas,Central America,21041.0,1,Spanish,13.83333333,-88.91666666,True,True
+SMR,SM,San Marino,Europe,Southern Europe,61.0,1,Italian,43.76666666,12.41666666,True,True
+SOM,SO,Somalia,Africa,Eastern Africa,637657.0,2,Arabic,10.0,49.0,True,True
+SPM,PM,Saint Pierre and Miquelon,Americas,North America,242.0,1,French,46.83333333,-56.33333333,False,False
+SRB,RS,Serbia,Europe,Southeast Europe,88361.0,1,Serbian,44.0,21.0,True,True
+SSD,SS,South Sudan,Africa,Middle Africa,619745.0,1,English,7.0,30.0,True,True
+STP,ST,São Tomé and Príncipe,Africa,Middle Africa,964.0,1,Portuguese,1.0,7.0,True,True
+SUR,SR,Suriname,Americas,South America,163820.0,1,Dutch,4.0,-56.0,True,True
+SVK,SK,Slovakia,Europe,Central Europe,49037.0,1,Slovak,48.66666666,19.5,True,True
+SVN,SI,Slovenia,Europe,Central Europe,20273.0,1,Slovene,46.11666666,14.81666666,True,True
+SWE,SE,Sweden,Europe,Northern Europe,450295.0,1,Swedish,62.0,15.0,True,True
+SWZ,SZ,Eswatini,Africa,Southern Africa,17364.0,2,English,-26.5,31.5,True,True
+SXM,SX,Sint Maarten,Americas,Caribbean,34.0,3,English,18.033333,-63.05,False,False
+SYC,SC,Seychelles,Africa,Eastern Africa,452.0,3,Seychellois Creole,-4.58333333,55.66666666,True,True
+SYR,SY,Syria,Asia,Western Asia,185180.0,1,Arabic,35.0,38.0,True,True
+TCA,TC,Turks and Caicos Islands,Americas,Caribbean,948.0,1,English,21.75,-71.58333333,False,False
+TCD,TD,Chad,Africa,Middle Africa,1284000.0,2,Arabic,15.0,19.0,True,True
+TGO,TG,Togo,Africa,Western Africa,56785.0,1,French,8.0,1.16666666,True,True
+THA,TH,Thailand,Asia,South-Eastern Asia,513120.0,1,Thai,15.0,100.0,True,True
+TJK,TJ,Tajikistan,Asia,Central Asia,143100.0,2,Russian,39.0,71.0,True,True
+TKL,TK,Tokelau,Oceania,Polynesia,12.0,3,English,-9.0,-172.0,False,False
+TKM,TM,Turkmenistan,Asia,Central Asia,488100.0,2,Russian,40.0,60.0,True,True
+TLS,TL,Timor-Leste,Asia,South-Eastern Asia,14874.0,2,Portuguese,-8.83333333,125.91666666,True,True
+TON,TO,Tonga,Oceania,Polynesia,747.0,2,English,-20.0,-175.0,True,True
+TTO,TT,Trinidad and Tobago,Americas,Caribbean,5130.0,1,English,11.0,-61.0,True,True
+TUN,TN,Tunisia,Africa,Northern Africa,163610.0,1,Arabic,34.0,9.0,True,True
+TUR,TR,Türkiye,Asia,Western Asia,783562.0,1,Turkish,39.0,35.0,True,True
+TUV,TV,Tuvalu,Oceania,Polynesia,26.0,2,English,-8.0,178.0,True,True
+TWN,TW,Taiwan,Asia,Eastern Asia,36193.0,1,Chinese,23.5,121.0,False,False
+TZA,TZ,Tanzania,Africa,Eastern Africa,945087.0,2,English,-6.0,35.0,True,True
+UGA,UG,Uganda,Africa,Eastern Africa,241550.0,2,English,1.0,32.0,True,True
+UKR,UA,Ukraine,Europe,Eastern Europe,603500.0,1,Ukrainian,49.0,32.0,True,True
+UMI,UM,United States Minor Outlying Islands,Americas,North America,34.2,1,English,19.3,166.633333,False,False
+URY,UY,Uruguay,Americas,South America,181034.0,1,Spanish,-33.0,-56.0,True,True
+USA,US,United States,Americas,North America,9372610.0,1,English,38.0,-97.0,True,True
+UZB,UZ,Uzbekistan,Asia,Central Asia,447400.0,2,Russian,41.0,64.0,True,True
+VAT,VA,Vatican City,Europe,Southern Europe,0.44,2,Italian,41.9,12.45,True,True
+VCT,VC,Saint Vincent and the Grenadines,Americas,Caribbean,389.0,1,English,13.25,-61.2,True,True
+VEN,VE,Venezuela,Americas,South America,916445.0,1,Spanish,8.0,-66.0,True,True
+VGB,VG,British Virgin Islands,Americas,Caribbean,151.0,1,English,18.431383,-64.62305,False,False
+VIR,VI,United States Virgin Islands,Americas,Caribbean,347.0,1,English,18.35,-64.933333,False,False
+VNM,VN,Vietnam,Asia,South-Eastern Asia,331212.0,1,Vietnamese,16.16666666,107.83333333,True,True
+VUT,VU,Vanuatu,Oceania,Melanesia,12189.0,3,Bislama,-16.0,167.0,True,True
+WLF,WF,Wallis and Futuna,Oceania,Polynesia,142.0,1,French,-13.3,-176.2,False,False
+WSM,WS,Samoa,Oceania,Polynesia,2842.0,2,English,-13.58333333,-172.33333333,True,True
+YEM,YE,Yemen,Asia,Western Asia,527968.0,1,Arabic,15.0,48.0,True,True
+ZAF,ZA,South Africa,Africa,Southern Africa,1221037.0,11,Afrikaans,-29.0,24.0,True,True
+ZMB,ZM,Zambia,Africa,Eastern Africa,752612.0,1,English,-15.0,30.0,True,True
+ZWE,ZW,Zimbabwe,Africa,Eastern Africa,390757.0,15,Chibarwe,-20.0,30.0,True,True
